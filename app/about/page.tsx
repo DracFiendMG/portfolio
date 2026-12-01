@@ -1,5 +1,6 @@
 import Image from "next/image";
 import profile from "@/public/profile_copy.jpg";
+import computer from "@/public/computer.jpg";
 
 export default function About() {
     return (
@@ -41,25 +42,46 @@ export default function About() {
             </section>
             <section className="w-[calc(100%-2.5rem)] md:w-[calc(100%-5rem)] max-w-360 mx-auto my-10 md:my-20">
                 <h1 className="text-xs font-mono uppercase text-[#737373]">- The Capabilities -</h1>
-                <div>
-                    <div>
+                <div className="grid md:grid-cols-3 gap-5 mt-5">
+                    <div className="border-3 border-black p-7">
                         <span className="material-symbols-outlined">architecture</span>
                         <h2>Full Stack Engineering</h2>
                         <p>End-to-end application development focusing on performance, security, and seamless user experience.</p>
                     </div>
-                    <div>
+                    <div className="border-3 border-black p-7">
                         <span className="material-symbols-outlined">grid_view</span>
                         <h2>Design Systems</h2>
                         <p>Building robust, scalable component libraries and APIs that empower teams to ship high-quality features at speed.</p>
                     </div>
-                    <div>
+                    <div className="border-3 border-black p-7">
                         <h2>Technical Toolkit</h2>
                         {/* List of tools and technologies used */}
+                        <div>
+                            <p>Next.js</p>
+                            <p>App Router</p>
+                        </div>
+                        <div>
+                            <p>React</p>
+                            <p>Hooks & Patterns</p>
+                        </div>
+                        <div>
+                            <p>Tailwind CSS</p>
+                            <p>Utility-First</p>
+                        </div>
+                        <div>
+                            <p>TypeScript</p>
+                            <p>Type Safety</p>
+                        </div>
+                        <div>
+                            <p>Node.js</p>
+                            <p>Server-Side Logic</p>
+                        </div>
+                        <p>My stack is chosen for its performance, maintainability, and structural honesty. I build with code that reflects the design intent precisely.</p>
                     </div>
                     <div>
-                        {/* An Image */}
+                        <Image className="border-3 border-black" src={computer} alt="Computer" width={500} height={500}></Image>
                     </div>
-                    <div>
+                    <div className="border-3 border-black p-7">
                         <span className="material-symbols-outlined">view_in_ar</span>
                         <h2>Motion & Prototyping</h2>
                         <p>Crafting linear, snappy interactions that provide tactile feedback without unnecessary fluff.</p>
