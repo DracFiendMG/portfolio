@@ -43,58 +43,60 @@ export default function About() {
             <section className="w-[calc(100%-2.5rem)] md:w-[calc(100%-5rem)] max-w-360 mx-auto my-10 md:my-20">
                 <h1 className="text-xs font-mono uppercase text-[#737373]">- The Capabilities -</h1>
                 <div className="grid md:grid-cols-3 gap-5 mt-5">
-                    <div className="border-3 border-black p-7">
-                        <span className="material-symbols-outlined">architecture</span>
-                        <h2>Full Stack Engineering</h2>
-                        <p>End-to-end application development focusing on performance, security, and seamless user experience.</p>
+                    <div className="border-3 border-black p-7 bg-[#F0F1F1] flex flex-col gap-4">
+                        <span className="material-symbols-outlined text-3xl!">architecture</span>
+                        <h2 className="font-bold font-sora text-xl">Full Stack Engineering</h2>
+                        <p className="font-inter">End-to-end application development focusing on performance, security, and seamless user experience.</p>
                     </div>
-                    <div className="border-3 border-black p-7">
-                        <span className="material-symbols-outlined">grid_view</span>
-                        <h2>Design Systems</h2>
-                        <p>Building robust, scalable component libraries and APIs that empower teams to ship high-quality features at speed.</p>
+                    <div className="border-3 border-black p-7 bg-black text-white flex flex-col gap-4">
+                        <span className="material-symbols-outlined text-3xl!">grid_view</span>
+                        <h2 className="font-bold font-sora text-xl">Design Systems</h2>
+                        <p className="font-inter">Building robust, scalable component libraries and APIs that empower teams to ship high-quality features at speed.</p>
                     </div>
-                    <div className="border-3 border-black p-7">
-                        <h2>Technical Toolkit</h2>
+                    <div className="border-3 border-black p-7 flex flex-col gap-4">
+                        <h2 className="text-xs font-mono uppercase text-[#737373]">Technical Toolkit</h2>
                         {/* List of tools and technologies used */}
-                        <div>
-                            <p>Next.js</p>
-                            <p>App Router</p>
+                        <div className="flex flex-col gap-4 uppercase">
+                            <div className="flex justify-between border-b-2 border-[#ececec] py-4">
+                                <p className="font-inter font-semibold">Next.js</p>
+                                <p className="font-mono text-xs self-end">App Router</p>
+                            </div>
+                            <div className="flex justify-between border-b-2 border-[#ececec] py-4">
+                                <p className="font-inter font-semibold">React</p>
+                                <p className="font-mono text-xs self-end">Hooks & Patterns</p>
+                            </div>
+                            <div className="flex justify-between border-b-2 border-[#ececec] py-4">
+                                <p className="font-inter font-semibold">Tailwind CSS</p>
+                                <p className="font-mono text-xs self-end">Utility-First</p>
+                            </div>
+                            <div className="flex justify-between border-b-2 border-[#ececec] py-4">
+                                <p className="font-inter font-semibold">TypeScript</p>
+                                <p className="font-mono text-xs self-end">Type Safety</p>
+                            </div>
+                            <div className="flex justify-between border-b-2 border-[#ececec] py-4">
+                                <p className="font-inter font-semibold">Node.js</p>
+                                <p className="font-mono text-xs self-end">Server-Side Logic</p>
+                            </div>
                         </div>
-                        <div>
-                            <p>React</p>
-                            <p>Hooks & Patterns</p>
-                        </div>
-                        <div>
-                            <p>Tailwind CSS</p>
-                            <p>Utility-First</p>
-                        </div>
-                        <div>
-                            <p>TypeScript</p>
-                            <p>Type Safety</p>
-                        </div>
-                        <div>
-                            <p>Node.js</p>
-                            <p>Server-Side Logic</p>
-                        </div>
-                        <p>My stack is chosen for its performance, maintainability, and structural honesty. I build with code that reflects the design intent precisely.</p>
+                        <p className="p-8 border-2 border-[#737373] bg-[#F0F1F1] font-mono text-xs mt-8">My stack is chosen for its performance, maintainability, and structural honesty. I build with code that reflects the design intent precisely.</p>
                     </div>
                     <div>
                         <Image className="border-3 border-black" src={computer} alt="Computer" width={500} height={500}></Image>
                     </div>
-                    <div className="border-3 border-black p-7">
-                        <span className="material-symbols-outlined">view_in_ar</span>
-                        <h2>Motion & Prototyping</h2>
-                        <p>Crafting linear, snappy interactions that provide tactile feedback without unnecessary fluff.</p>
+                    <div className="border-3 border-black p-7 bg-[#00F0FF] flex flex-col gap-4">
+                        <span className="material-symbols-outlined text-3xl!">view_in_ar</span>
+                        <h2 className="font-bold font-sora uppercase text-xl">Motion & Prototyping</h2>
+                        <p className="font-inter">Crafting linear, snappy interactions that provide tactile feedback without unnecessary fluff.</p>
                     </div>
                 </div>
             </section>
             <section>
                 <div>
-                    <h1></h1>
-                    <p></p>
+                    <h1>Ready to build the next standard?</h1>
+                    <p>I am currently accepting select opportunities for Q3/Q4 2024. If you value precision, speed, and a strong point of view, let's connect.</p>
                     <div>
-                        <button></button>
-                        <button></button>
+                        <button>Start a conversation <span className="material-symbols-outlined">arrow_forward</span></button>
+                        <button>Download Portfolio</button>
                     </div>
                 </div>
                 <div>
