@@ -90,17 +90,26 @@ export default function About() {
                     </div>
                 </div>
             </section>
-            <section>
-                <div>
-                    <h1>Ready to build the next standard?</h1>
-                    <p>I am currently accepting select opportunities for Q3/Q4 2024. If you value precision, speed, and a strong point of view, let's connect.</p>
-                    <div>
-                        <button>Start a conversation <span className="material-symbols-outlined">arrow_forward</span></button>
-                        <button>Download Portfolio</button>
+            <section className="w-[calc(100%-2.5rem)] md:w-[calc(100%-5rem)] max-w-360 mx-auto my-10 md:my-20 flex flex-col md:flex-row gap-5">
+                <div className="flex flex-col gap-7">
+                    <h1 className="text-4xl font-sora font-semibold">Ready to build the next standard?</h1>
+                    <p className="text-[#737373] font-inter">I am currently accepting select opportunities for Q3/Q4 2024. If you value precision, speed, and a strong point of view, let's connect.</p>
+                    <div className="flex gap-3 flex-wrap">
+                        <button className="bg-black text-white py-5 px-10 flex uppercase gap-4 text-xs items-center font-mono">Start a conversation<span className="material-symbols-outlined">arrow_forward</span></button>
+                        <button className="border-2 border-[#737373] py-5 px-10 flex uppercase gap-4 text-xs items-center font-mono">Download Portfolio (PDF)</button>
                     </div>
                 </div>
                 <div>
-
+                    <div>
+                        <h3>Connect</h3>
+                        <p>LinkedIn</p>
+                        <p>GitHub</p>
+                        <p>Medium</p>
+                    </div>
+                    <div>
+                        <h3>Location</h3>
+                        <p>Hyderabad, India</p>
+                    </div>
                 </div>
             </section>
         </div>
